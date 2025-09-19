@@ -1,0 +1,9 @@
+.angular
+node_modules
+
+dist
+release
+
+# generated files
+app/main.js
+app/main.js.map

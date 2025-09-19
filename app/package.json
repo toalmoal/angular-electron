@@ -1,0 +1,13 @@
+{
+  "name": "angular-electron",
+  "description": "Angular Electron sample",
+  "author": {
+    "name": "ToalMoal Private Ltd.",
+    "email": "support@toalmoal.com"
+  },
+  "version": "0.0.1",
+  "main": "main.js",
+  "private": true,
+  "dependencies": {
+  }
+}
